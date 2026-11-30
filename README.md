@@ -1,106 +1,90 @@
-![Hugo da Silva — Customer Experience and Technical Support](assets/banner.svg)
+# Hugo da Silva
 
-### SaaS Customer Support | Technical Support | Customer Experience | Onboarding
+### Customer Onboarding Specialist · SaaS Implementation Support · Customer Experience
 
-I help customers navigate digital products, resolve technical issues, and have better experiences with the services they use.
+Based in Barcelona, Spain
 
-With 6 years of experience across customer experience, technical support, and digital services, I bring a combination of customer communication, structured problem-solving, escalation management, and cross-functional collaboration.
+I’m a Customer Experience and Technical Support professional with six years of experience supporting customers across SaaS platforms, digital services, mobile applications and online systems.
 
-I'm particularly interested in SaaS companies where customer support, onboarding, and product quality work together.
-
-**[View my portfolio & interactive CV](https://trindadeproduction-maker.github.io/trindadeproduction-maker/)** · **[Download my CV](https://trindadeproduction-maker.github.io/Hugo-Da-Silva-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/hugo-d-56749b93/)** · **[Email](mailto:trindadeproduction@gmail.com)**
-
-
----
+My work combines customer guidance and software adoption with practical technical support: helping users through initial setup, account configuration, service activation, device setup and installation guidance. I enjoy making technical processes understandable, resolving issues methodically and working with internal teams to improve the customer experience.
 
 ## What I bring
 
-**Customer Experience & Support**
-- B2B and B2C customer communication
-- Ticket management and SLA-driven support
-- Escalation handling and conflict resolution
-- Customer satisfaction and service quality
+- **Customer onboarding and adoption:** software demonstrations, user training, setup guidance and follow-up.
+- **SaaS and technical support:** troubleshooting, issue resolution, escalations and SLA-focused support.
+- **Implementation support:** account configuration, service activation, device setup and initial installation guidance.
+- **Customer relationships:** B2B and B2C support, clear communication and cross-functional collaboration.
+- **Quality and improvement:** bug reporting, QA testing, process improvement and knowledge sharing.
 
-**Technical Support & Troubleshooting**
-- Mobile applications and digital services
-- iOS and Android troubleshooting
-- Wi-Fi and network troubleshooting
-- Bug reporting, QA testing, and issue documentation
+## Experience
 
-**Onboarding & Customer Operations**
-- Customer guidance and service education
-- Team mentoring and knowledge sharing
-- Process optimization and documentation
-- Collaboration with ICT and product teams
+### numa — Senior CX B2C, Technical Support
+*EU / Remote · November 2021 – November 2025*
 
-## Portfolio Selected case studies
+- Supported approximately **80–200 customers per day** across digital guest services, mobile applications, in-room technology and online reservation platforms.
+- Assisted with initial setup and implementation activities, including account configuration, service activation, device setup and initial installation guidance.
+- Explained platform features and technical processes, and provided ongoing troubleshooting and follow-up.
+- Managed complex cases and escalations while maintaining service quality and SLA compliance.
+- Collaborated with ICT and Product teams on bug reporting, QA testing and technical transitions.
+- Identified opportunities to improve customer journeys and digital interactions.
+- Mentored junior specialists and shared knowledge across the team.
 
+### TheFork — B2B & B2C Southern Market Specialist
+*Barcelona, Spain · December 2016 – March 2017*
 
-- **Technical troubleshooting:** A structured approach to diagnosing a customer-facing digital service issue.
-- **Customer onboarding:** A proposed onboarding journey designed to reduce confusion and help users reach their first successful outcome.
-- **Support process improvement:** A practical workflow for documenting recurring issues, escalating bugs, and communicating findings to product teams.
+- Delivered individual demonstrations and explained TheFork Manager features to restaurant users.
+- Guided customers through platform use and relevant setup processes.
+- Followed up after training and provided additional support to help users adopt the software.
+- Supported B2B restaurant partners and B2C customers.
 
+### Suntransfers.com — CRM B2B & B2C Representative
+*Girona, Spain · April 2016 – November 2016*
 
-## Tools & platforms
+- Supported B2C customers and B2B partners in a private transportation service environment.
+- Responded to enquiries, helped resolve service-related issues and managed partner relationships.
+- Focused on communication, service quality and customer satisfaction.
 
-- Customer Support: Zendesk, Front, Aircall  
+## Skills and tools
 
-- Collaboration & Productivity: Slack, Asana, Notion, Google Workspace  
+**Customer onboarding & support:** SaaS platform adoption, account configuration, service activation, software demonstrations, user training, customer follow-up, technical troubleshooting, escalation management, SLA management, B2B/B2C support.
 
-- Analytics & Monitoring:  Grafana, Looker  
+**Customer experience & collaboration:** Zendesk, Front, Aircall, TextBlaze, Slack, Asana, Notion, Microsoft Teams, Google Workspace.
 
-- Digital Services & Hospitality: Apaleo, Wifirst, Nevaya, HikCentral Client
+**Microsoft tools:** OneDrive, Outlook, Word, Excel, PowerPoint.
 
-## Professional experience
+**Monitoring & analytics:** Grafana, Looker.
 
-**Coffee with Muggles — Founder**
-November 2025–Present
-- Created a professional social companionship service focused on meaningful human connection, active listening, and supportive conversations.
+**Digital platforms & hospitality systems:** Apaleo, OTA Extranets, Nevaya, Wifirst, HikCentral Client, Glutz, TESA, Aquiles, Salto, payment systems in CRM environments.
 
-**numa — Senior CX B2C, Technical Support**  
-November 2021 – November 2025
+**Technical support:** iOS, Android, Wi-Fi and network troubleshooting, bug reporting, QA testing.
 
-- Supported digital guest services, mobile applications, in-room technology, and online reservations.
-- Handled customer escalations and supported colleagues with technical issues and service quality.
-- Collaborated with ICT and product teams on bug reporting, QA testing, and technical transitions.
-- Contributed to process improvements across the digital guest journey.
+**Programming & development:** HTML5, CSS3, JavaScript, Python, Django, React, PowerShell, GitHub, Visual Studio, Docker.
 
-**Decathlon España — Logistics Worker & Health and Safety Delegate**
-February 2018–October 2021
+**AI tools:** ChatGPT, Gemini, Perplexity.
 
-- Contributed to workplace safety initiatives, training, and operational processes.
+## Education
 
-**TheFork B2B & B2C Southern Market Specialist**
-December 2016 - March 2017
+- **CIEF** — Programming with Object-Oriented Languages and Relational Databases (March 2026 – November 2026).
+- **University of Cádiz (UCA)** — Degree in Tourism; Technician in Tourism Businesses and Activities (2009–2012).
 
-- Educating restaurants on the use of TheFork Manager and providing excellent customer service to both restaurants and customers.
+## Certifications
 
-**Suntransfers.com CRM B2B & B2C representative**
-April 2016 - November 2016
-
-- Providing 24/7 customer care assistance on private transportation and managing partner relationships to improve customer satisfaction.
-
-## Education & continuous learning
-
-- Programming with Object-Oriented Languages and Relational Databases — CIEF, 2026
-- Degree in Tourism; Technician in Tourism Businesses and Activities — UCA, 2009–2012
-- [Microsoft Certified: Azure AI Fundamentals ](https://www.credly.com/badges/e8e0aa43-fc36-42de-b67f-46fcfa2e41a3/linked_in_profile)  —  July 13, 2026
+- Microsoft Certified: Azure AI Fundamentals (AI-900).
+- English Language Certificate — Northampton University, London, UK.
 
 ## Languages
 
- - Portuguese Native
- - Spanish bilingual
- - English bilingual
- - Catalan Professional working proficiency
- - French Professional working proficiency 
+- Spanish — Native / Bilingual
+- English — Native / Bilingual
+- Portuguese — Native / Bilingual
+- French — Limited Working Proficiency
+- Italian — Elementary
+- Catalan — Limited Working Proficiency
 
-## Let's connect
+## Career interests
 
-I'm interested in opportunities in SaaS Customer Support, Technical Support, Customer Onboarding, and Customer Experience Operations.
+Customer Onboarding · SaaS Implementation Support · Technical Onboarding · Customer Success · Product Adoption
 
-[Connect on LinkedIn](https://www.linkedin.com/in/hugo-d-56749b93/) · [Contact me by email](mailto:trindadeproduction@gmail.com)
-## Let's connect
+---
 
-I'm interested in SaaS Customer Support, Technical Support, Customer Onboarding, and Customer Experience Operations.
-
-[LinkedIn](https://www.linkedin.com/in/hugo-d-56749b93/) · [Email](mailto:trindadeproduction@gmail.com)
+*This profile intentionally omits personal phone and email details. For recruitment enquiries, please use the contact options available through my professional profile.*
