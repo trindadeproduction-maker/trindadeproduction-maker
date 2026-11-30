@@ -4,6 +4,12 @@
 
 # Hugo da Silva
 
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hugo-d-56749b93/) · [Portfolio Website](https://trindadeproduction-maker.github.io/trindadeproduction-maker/)
+
+
 ### Customer Onboarding Specialist · SaaS Implementation Support · Customer Experience
 
 Based in Barcelona, Spain
